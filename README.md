@@ -24,17 +24,6 @@ The main objective of this project is to demonstrate a clear understanding of:
 
 ---
 
-## 📂 Project Structure
-
-Portfolio/
- │
- ├── index.html
- ├── README.md
- └── screenshots/
-       └──projects.png
-
----
-
 ## ⚙️ Setup Instructions
 
 1. Clone the GitHub repository:
